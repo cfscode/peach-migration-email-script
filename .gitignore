@@ -1,0 +1,12 @@
+.gradle/
+build/
+.idea/
+*.iml
+*.csv
+!examples/*.csv
+.peach-state/
+reports/
+.env
+*.log
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
